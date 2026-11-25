@@ -1,0 +1,31 @@
+/* Telegram AI → Menu editor */
+#tgai-menu-editor { max-width: 980px; margin-top: 16px; }
+.tgai-items { list-style: none; margin: 0; padding: 0; }
+.tgai-item { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; margin: 0 0 8px; }
+.tgai-item.is-open { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
+.tgai-item__head { display: flex; align-items: center; gap: 8px; padding: 6px 10px; }
+.tgai-item__toggle { display: flex; flex: 1; align-items: center; gap: 8px; min-width: 0; padding: 4px 0; border: 0; background: none; cursor: pointer; text-align: left; font-size: 14px; }
+.tgai-item__toggle strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.tgai-item__toggle code { font-size: 12px; }
+.tgai-item__tools { display: flex; align-items: center; gap: 10px; }
+.tgai-item__tools .button-link[disabled] { opacity: .3; cursor: default; }
+.tgai-badge { padding: 1px 8px; border-radius: 10px; background: #f0f0f1; color: #50575e; font-size: 12px; white-space: nowrap; }
+.tgai-badge--submenu { background: #e7f1fb; color: #135e96; }
+.tgai-badge--files { background: #f9eeda; color: #8a5a00; }
+.tgai-badge--url { background: #e5f4e4; color: #1a6b1f; }
+.tgai-item__body { padding: 4px 14px 14px; border-top: 1px solid #dcdcde; }
+.tgai-row { display: flex; flex-wrap: wrap; gap: 16px; }
+.tgai-field { display: block; margin: 10px 0 0; }
+.tgai-field__label { display: block; margin-bottom: 4px; font-weight: 600; }
+.tgai-field .description { display: block; margin-top: 4px; }
+.tgai-types { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0 0; }
+.tgai-types legend { width: 100%; margin-bottom: 4px; font-weight: 600; }
+.tgai-files { margin-top: 12px; }
+.tgai-file { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; padding: 8px; border: 1px solid #dcdcde; border-radius: 4px; background: #f6f7f7; }
+.tgai-file img { object-fit: cover; border-radius: 3px; }
+.tgai-file .dashicons { width: 40px; height: 40px; font-size: 40px; color: #8c8f94; }
+.tgai-file__name { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.tgai-file__name strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.tgai-file input { flex: 1; }
+.tgai-submenu { margin-top: 14px; padding: 12px 0 0 14px; border-left: 3px solid #72aee6; }
+.tgai-empty { color: #646970; font-style: italic; }

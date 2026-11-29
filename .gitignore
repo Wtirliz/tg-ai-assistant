@@ -1,0 +1,3 @@
+/vendor/
+/tests/wp-tests-config.php
+/.phpunit.result.cache

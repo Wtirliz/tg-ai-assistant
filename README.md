@@ -125,6 +125,14 @@ The core logic (message splitting, keyword extraction, role normalisation, updat
 php tests/run.php
 ```
 
+Integration tests run against a real WordPress install and a **separate, empty** test database (the WordPress test suite drops every table in it). They cover table creation, the webhook secret check, subscriber storage and webhook update handling. Outgoing HTTP is blocked, so they never call Telegram or the AI API.
+
+```bash
+composer install
+cp tests/wp-tests-config-sample.php tests/wp-tests-config.php   # set ABSPATH and the test DB
+composer test
+```
+
 ## Extending
 
 Add your own documents to the AI context, e.g. ACF fields or WooCommerce products:
